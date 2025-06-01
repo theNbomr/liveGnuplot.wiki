@@ -1,7 +1,7 @@
 # liveGnuplot
 
 ## What is liveGnuplot?
-Over a period of years, I have written many scripts that capture data from 'live' or (quasi) realtime systems. Mostly, they were a re-hash of some prior instance of a similar script. Sometimes I would add some features, optimize the code in some way, or fix a bug here or there. The number of scripts has grown, and there are a couple of exaples of those included here. 
+Over a period of years, I have written many scripts that capture data from 'live' or (quasi) realtime systems. Mostly, they were a re-hash of some prior instance of a similar script. Sometimes I would add some features, optimize the code in some way, or fix a bug here or there. The number of scripts has grown, and there are a couple of examples of those included here. 
 
 The basic idea has always been to capture data to files that are compatible with the [gnuplot](http://www.gnuplot.info/) graphing package. My most common use case has been to wrap gnuplot in a script that continuously plots a series of daily log files, updating on a periodic basis so that a quasi realtime plot of things like environmental parameters can be visualized. The standard data file format has always been a time-of-day column, and a Y-data column, that gnuplot can simply read and turn into a graph. This will be the target for the initial version, however greater versatility is anticipated.
 
