@@ -22,9 +22,10 @@ The immediate goal is to have something that is versatile enough to be able to r
   * **filesystem files**, 
   * relational databases (**Postgresql**, mySQL, SqlLite), 
   * influxDb, 
+  * Google Sheets, 
   * MQTT Topics, 
-  * EPICS C-A PVs, 
-  * network APIs such as RESTful web APIs.
+  * EPICS C-A PVs,
+  * other network APIs such as RESTful web APIs.
 
 ## Design objectives
 
